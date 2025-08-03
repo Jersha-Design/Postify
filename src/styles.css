@@ -1,0 +1,27 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+.navbar {
+  display: flex;
+  gap: 20px;
+  background-color: #333;
+  padding: 10px;
+}
+.navbar a, .navbar span {
+  color: white;
+  text-decoration: none;
+}
+.navbar button {
+  margin-left: auto;
+}
+.post {
+  background: white;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 4px;
+}
+.post img {
+  vertical-align: middle;
+}
